@@ -1,3 +1,3 @@
 # Falcon Assembly
 
-[[/Images/Finished.jpg|alt=Finished Blaster]]
+![Finished Blaster](/Images/Finished.jpg)
